@@ -1,0 +1,18 @@
+# Ignore Gradle build and cache files
+.gradle/
+build/
+
+# Ignore IDE settings
+.idea/
+.vscode/
+out/
+
+# Ignore compiled class files
+*.class
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
